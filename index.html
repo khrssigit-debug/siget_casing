@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <!-- Google Tag Manager -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5FLMRJBD"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Rawuh — Grosir Case iPhone Rumahan Semarang</title>
+    <meta name="description" content="Grosir case iPhone rumahan Semarang berizin NIB & SNI. Minimal order 1 dus isi 24 buah boleh campur varian untuk seri iPhone 11 sampai 16.">
+
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet Utama -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- =====================================================================
+         1. HEADER & NAVIGASI DENGAN LOGO KUSTOM CASE RAWUH
+         ===================================================================== -->
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <!-- Logo Brand Case Rawuh (Custom SVG) -->
+            <a href="#beranda" class="brand-logo" aria-label="Beranda Case Rawuh">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="40" height="40" rx="11" fill="#0D0D0F"/>
+                    <!-- Siluet Case iPhone -->
+                    <rect x="11" y="6" width="18" height="28" rx="4.5" stroke="#FFFFFF" stroke-width="2"/>
+                    <!-- Modul Kamera -->
+                    <rect x="14" y="9.5" width="6.5" height="6.5" rx="1.8" fill="#FFFFFF"/>
+                    <circle cx="16" cy="11.5" r="0.9" fill="#0D0D0F"/>
+                    <circle cx="18.5" cy="14" r="0.9" fill="#0D0D0F"/>
+                    <!-- Monogram Garis R -->
+                    <path d="M16 22H21.5C22.8807 22 24 23.1193 24 24.5C24 25.8807 22.8807 27 21.5 27H16V22Z" stroke="#FFFFFF" stroke-width="1.8"/>
+                    <path d="M16 27V30M21 27L24 30" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+                <span>
+                    Case Rawuh
+                    <small>Semarang Wholesale</small>
+                </span>
+            </a>
+
+            <!-- Menu Desktop -->
+            <nav class="nav-links" aria-label="Navigasi Utama">
+                <a href="#beranda" class="active">Beranda</a>
+                <a href="#katalog">6 Varian Produk</a>
+                <a href="#harga">Harga &amp; Untung</a>
+                <a href="#cara-reseller">Cara Reseller</a>
+                <a href="#tentang">Tentang &amp; Izin</a>
+            </nav>
+
+            <!-- Tombol Keranjang Dus & Menu HP -->
+            <div class="nav-actions">
+                <button type="button" class="cart-trigger" id="btn-buka-dus" aria-label="Buka simulasi pesanan dus">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+                    </svg>
+                    <span>Dus Saya</span>
+                    <span class="cart-badge" id="badge-jumlah-pcs">0/24</span>
+                </button>
+
+                <button type="button" class="mobile-toggle" id="btn-menu-mobile" aria-expanded="false" aria-label="Buka menu navigasi">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Dropdown -->
+        <nav class="mobile-menu" id="menu-mobile" aria-label="Navigasi Mobile">
+            <a href="#beranda">Beranda</a>
+            <a href="#katalog">6 Varian Produk</a>
+            <a href="#harga">Harga &amp; Hitungan Untung</a>
+            <a href="#cara-reseller">Cara Jadi Reseller</a>
+            <a href="#tentang">Tentang Kami &amp; Workshop</a>
+            <button type="button" class="btn btn-primary" onclick="bukaModalTerimaKasih('Konsultasi Reseller Langsung')">
+                Pesan lewat WhatsApp
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- =================================================================
+             2. HERO SECTION (LAYAR PERTAMA)
+             ================================================================= -->
+        <section id="beranda" class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <span class="eyebrow">Produksi Rumahan Semarang · Seri iPhone 11–16</span>
+                    <h1 class="hero-title">
+                        Case iPhone rumahan Semarang untuk rak toko aksesoris Anda
+                    </h1>
+                    <p class="hero-desc">
+                        Harga grosir, izin usaha NIB &amp; SNI, serta simulasi keuntungan bisa Anda hitung sendiri secara transparan sebelum memesan.
+                    </p>
+
+                    <div class="hero-cta">
+                        <a href="#katalog" class="btn btn-primary">
+                            <span>Pilih Varian Campur Dus</span>
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                            </svg>
+                        </a>
+                        <a href="#harga" class="btn btn-secondary">
+                            <span>Lihat Harga &amp; Untung</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-metrics">
+                        <div class="metric-item">
+                            <strong>Rp21.000</strong>
+                            <span>Harga grosir per buah</span>
+                        </div>
+                        <div class="metric-item">
+                            <strong>24 Buah</strong>
+                            <span>Minimal 1 dus campur</span>
+                        </div>
+                        <div class="metric-item">
+                            <strong>Rp168.000</strong>
+                            <span>Estimasi untung per dus</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-media">
+                    <div class="hero-image-card">
+                        <img 
+                            src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?auto=format&fit=crop&w=900&q=80" 
+                            alt="Koleksi case iPhone elegan Case Rawuh Semarang"
+                        >
+                        <div class="hero-caption">
+                            <span>Foto ilustrasi koleksi produk Case Rawuh</span>
+                            <span>Siap kirim se-Pulau Jawa</span>
+                        </div>
+                    </div>
+
+                    <div class="floating-badge">
+                        <strong>Resmi Berizin NIB &amp; SNI</strong>
+                        <span>Garansi bahan anti-kuning 6 bulan (contoh)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             3. TIGA ALASAN MEMILIH CASE RAWUH
+             ================================================================= -->
+        <section class="section-padding bg-soft">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Standar Kualitas</span>
+                    <h2 class="section-title">Kenapa toko aksesoris memilih Case Rawuh</h2>
+                    <p class="section-subtitle">Dirancang khusus untuk kebutuhan perputaran stok toko aksesoris HP dan reseller daring.</p>
+                </div>
+
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3>Berizin NIB &amp; SNI</h3>
+                        <p>Legalitas usaha tercatat jelas dan sertifikat asli dapat dilihat langsung saat berkunjung ke workshop Semarang.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                        </div>
+                        <h3>Bahan tahan lama &amp; anti-kuning</h3>
+                        <p>Material polimer pilihan tidak cepat kusam, getas, atau menguning meski dipajang lama di rak etalase toko.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+                            </svg>
+                        </div>
+                        <h3>Minimal 1 dus, boleh campur varian</h3>
+                        <p>Cukup 24 buah per dus dan bebas mencampur 6 varian maupun seri iPhone 11–16 tanpa menumpuk stok mati.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             4. KATALOG 6 VARIAN PRODUK + FILTER + TAMBAH KE DUS
+             ================================================================= -->
+        <section id="katalog" class="section-padding">
+            <div class="container">
+                <div class="catalog-toolbar">
+                    <div>
+                        <span class="eyebrow">Katalog Grosir</span>
+                        <h2 class="section-title">6 Varian Produk Unggulan</h2>
+                        <p class="section-subtitle">Tersedia lengkap untuk seri iPhone 11 sampai iPhone 16. Klik <strong>+ Dus</strong> untuk menyusun pesanan.</p>
+                    </div>
+
+                    <!-- Filter Kategori -->
+                    <div class="filter-group" role="tablist" aria-label="Filter Varian Produk">
+                        <button type="button" class="filter-btn active" data-filter="semua">Semua (6)</button>
+                        <button type="button" class="filter-btn" data-filter="tipis">Tipis &amp; Elegan</button>
+                        <button type="button" class="filter-btn" data-filter="proteksi">Proteksi Ekstra</button>
+                        <button type="button" class="filter-btn" data-filter="magsafe">MagSafe &amp; Tekstur</button>
+                    </div>
+                </div>
+
+                <div class="products-grid" id="grid-produk">
+                    <!-- PRODUK 1 -->
+                    <article class="product-card" data-kategori="tipis">
+                        <div class="product-thumb">
+                            <span class="product-tag">Terlaris Toko</span>
+                            <img 
+                                src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=700&q=80" 
+                                alt="Case iPhone Silikon Lembut Matte"
+                            >
+                            <span class="product-photo-note">Foto ilustrasi</span>
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-title">1. Silikon Lembut</h3>
+                            <p class="product-desc">Lapisan silikon cair halus anti-sidik jari dengan bagian dalam microfiber lembut untuk mencegah baret bodi iPhone.</p>
+                            <ul class="product-specs">
+                                <li><span>Ketebalan</span><strong>2 dari 5 (Tipis)</strong></li>
+                                <li><span>Kompatibilitas</span><strong>iPhone 11 – 16</strong></li>
+                                <li><span>Garansi Bahan</span><strong>6 Bulan (contoh)</strong></li>
+                            </ul>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <strong>Rp21.000</strong>
+                                    <span>Saran jual Rp28.000</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button type="button" class="btn btn-secondary btn-sm" onclick="lihatDetailProduk('Silikon Lembut', 'Ketebalan 2 dari 5 · Lapisan liquid silicone anti-noda dengan lapisan dalam microfiber.', 'iPhone 11, 12, 13, 14, 15, 16 (termasuk Pro & Pro Max)')">Detail</button>
+                                    <button type="button" class="btn btn-primary btn-sm" onclick="tambahKeDus('Silikon Lembut', 4)">+ 4 Pcs</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PRODUK 2 -->
+                    <article class="product-card" data-kategori="proteksi">
+                        <div class="product-thumb">
+                            <span class="product-tag">Anti-Kuning</span>
+                            <img 
+                                src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=700&q=80" 
+                                alt="Case iPhone Bening Kokoh Crystal Clear"
+                            >
+                            <span class="product-photo-note">Foto ilustrasi</span>
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-title">2. Bening Kokoh</h3>
+                            <p class="product-desc">Panel belakang akrilik jernih kristal dipadu bumper TPU fleksibel yang menahan benturan dan tidak cepat menguning.</p>
+                            <ul class="product-specs">
+                                <li><span>Ketebalan</span><strong>3 dari 5 (Sedang)</strong></li>
+                                <li><span>Kompatibilitas</span><strong>iPhone 11 – 16</strong></li>
+                                <li><span>Garansi Bahan</span><strong>6 Bulan (contoh)</strong></li>
+                            </ul>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <strong>Rp21.000</strong>
+                                    <span>Saran jual Rp28.000</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button type="button" class="btn btn-secondary btn-sm" onclick="lihatDetailProduk('Bening Kokoh', 'Ketebalan 3 dari 5 · Kombinasi hard acrylic backplate & bumper TPU tahan bentur.', 'iPhone 11, 12, 13, 14, 15, 16')">Detail</button>
+                                    <button type="button" class="btn btn-primary btn-sm" onclick="tambahKeDus('Bening Kokoh', 4)">+ 4 Pcs</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PRODUK 3 -->
+                    <article class="product-card" data-kategori="tipis">
+                        <div class="product-thumb">
+                            <span class="product-tag">Tampilan Eksekutif</span>
+                            <img 
+                                src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=700&q=80" 
+                                alt="Case iPhone Kulit Matte"
+                            >
+                            <span class="product-photo-note">Foto ilustrasi</span>
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-title">3. Kulit Matte</h3>
+                            <p class="product-desc">Tekstur kulit sintetis matte berkelas dengan tombol metalik responsif dan bingkai kamera terangkat.</p>
+                            <ul class="product-specs">
+                                <li><span>Ketebalan</span><strong>3 dari 5 (Sedang)</strong></li>
+                                <li><span>Kompatibilitas</span><strong>iPhone 11 – 16</strong></li>
+                                <li><span>Garansi Bahan</span><strong>6 Bulan (contoh)</strong></li>
+                            </ul>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <strong>Rp21.000</strong>
+                                    <span>Saran jual Rp28.000</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button type="button" class="btn btn-secondary btn-sm" onclick="lihatDetailProduk('Kulit Matte', 'Ketebalan 3 dari 5 · Kulit sintetis matte elegan, kesat di genggaman, tidak licin.', 'iPhone 11, 12, 13, 14, 15, 16')">Detail</button>
+                                    <button type="button" class="btn btn-primary btn-sm" onclick="tambahKeDus('Kulit Matte', 4)">+ 4 Pcs</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PRODUK 4 -->
+                    <article class="product-card" data-kategori="proteksi">
+                        <div class="product-thumb">
+                            <span class="product-tag">Tahan Banting</span>
+                            <img 
+                                src="https://images.unsplash.com/photo-1609081219090-a6d81d3085bf?auto=format&fit=crop&w=700&q=80" 
+                                alt="Case iPhone Pelindung Ekstra Shockproof"
+                            >
+                            <span class="product-photo-note">Foto ilustrasi</span>
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-title">4. Pelindung Ekstra</h3>
+                            <p class="product-desc">Dilengkapi bantalan udara (air-cushion) di keempat sudut untuk meredam guncangan saat ponsel terjatuh.</p>
+                            <ul class="product-specs">
+                                <li><span>Ketebalan</span><strong>4 dari 5 (Tebal)</strong></li>
+                                <li><span>Kompatibilitas</span><strong>iPhone 11 – 16</strong></li>
+                                <li><span>Garansi Bahan</span><strong>6 Bulan (contoh)</strong></li>
+                            </ul>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <strong>Rp21.000</strong>
+                                    <span>Saran jual Rp28.000</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button type="button" class="btn btn-secondary btn-sm" onclick="lihatDetailProduk('Pelindung Ekstra', 'Ketebalan 4 dari 5 · Perlindungan sudut maksimal dengan bibir layar tinggi 1.5mm.', 'iPhone 11, 12, 13, 14, 15, 16')">Detail</button>
+                                    <button type="button" class="btn btn-primary btn-sm" onclick="tambahKeDus('Pelindung Ekstra', 4)">+ 4 Pcs</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PRODUK 5 -->
+                    <article class="product-card" data-kategori="magsafe">
+                        <div class="product-thumb">
+                            <span class="product-tag">Magnet Kuat</span>
+                            <img 
+                                src="https://images.unsplash.com/photo-1616348436168-de43ad0db179?auto=format&fit=crop&w=700&q=80" 
+                                alt="Case iPhone MagSafe Matte Ring"
+                            >
+                            <span class="product-photo-note">Foto ilustrasi</span>
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-title">5. MagSafe Matte Ring</h3>
+                            <p class="product-desc">Punggung frosted matte semi-transparan dengan cincin magnetik presisi untuk pengisian daya nirkabel dan dompet MagSafe.</p>
+                            <ul class="product-specs">
+                                <li><span>Ketebalan</span><strong>3 dari 5 (Sedang)</strong></li>
+                                <li><span>Kompatibilitas</span><strong>iPhone 12 – 16</strong></li>
+                                <li><span>Garansi Bahan</span><strong>6 Bulan (contoh)</strong></li>
+                            </ul>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <strong>Rp21.000</strong>
+                                    <span>Saran jual Rp28.000</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button type="button" class="btn btn-secondary btn-sm" onclick="lihatDetailProduk('MagSafe Matte Ring', 'Ketebalan 3 dari 5 · Mendukung aksesori magnetik MagSafe dengan daya rekat stabil.', 'iPhone 12, 13, 14, 15, 16')">Detail</button>
+                                    <button type="button" class="btn btn-primary btn-sm" onclick="tambahKeDus('MagSafe Matte Ring', 4)">+ 4 Pcs</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PRODUK 6 -->
+                    <article class="product-card" data-kategori="magsafe">
+                        <div class="product-thumb">
+                            <span class="product-tag">Serat Karbon</span>
+                            <img 
+                                src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=700&q=80" 
+                                alt="Case iPhone Carbon Kevlar Slim"
+                            >
+                            <span class="product-photo-note">Foto ilustrasi</span>
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-title">6. Carbon Kevlar Slim</h3>
+                            <p class="product-desc">Anyaman motif serat karbon hitam doff yang ringan, kokoh, tidak licin di tangan, dan bebas bekas minyak.</p>
+                            <ul class="product-specs">
+                                <li><span>Ketebalan</span><strong>2 dari 5 (Tipis)</strong></li>
+                                <li><span>Kompatibilitas</span><strong>iPhone 11 – 16</strong></li>
+                                <li><span>Garansi Bahan</span><strong>6 Bulan (contoh)</strong></li>
+                            </ul>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <strong>Rp21.000</strong>
+                                    <span>Saran jual Rp28.000</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button type="button" class="btn btn-secondary btn-sm" onclick="lihatDetailProduk('Carbon Kevlar Slim', 'Ketebalan 2 dari 5 · Desain ultra-ringan motif karbon hitam elegan.', 'iPhone 11, 12, 13, 14, 15, 16')">Detail</button>
+                                    <button type="button" class="btn btn-primary btn-sm" onclick="tambahKeDus('Carbon Kevlar Slim', 4)">+ 4 Pcs</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             5. HARGA RESELLER & KALKULATOR SIMULASI KEUNTUNGAN
+             ================================================================= -->
+        <section id="harga" class="section-padding bg-soft">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Transparansi Harga</span>
+                    <h2 class="section-title">Harga Reseller &amp; Simulasi Keuntungan</h2>
+                    <p class="section-subtitle">Harga untuk toko dan reseller daring. Semua angka di halaman ini contoh.</p>
+                </div>
+
+                <div class="pricing-layout">
+                    <!-- Tabel Ketentuan Grosir -->
+                    <div class="card-box">
+                        <h3 style="font-size: 1.25rem; font-weight: 800; margin-bottom: 8px;">Ketentuan &amp; Rincian Grosir</h3>
+                        <p style="font-size: 14px; color: var(--text-secondary); margin-bottom: 16px;">Berlaku sama untuk seluruh 6 varian produk.</p>
+
+                        <table class="price-table">
+                            <tbody>
+                                <tr>
+                                    <th>Harga per buah</th>
+                                    <td>Rp21.000</td>
+                                </tr>
+                                <tr>
+                                    <th>Isi satu dus</th>
+                                    <td>24 buah</td>
+                                </tr>
+                                <tr>
+                                    <th>Harga per dus</th>
+                                    <td>Rp504.000</td>
+                                </tr>
+                                <tr>
+                                    <th>Minimal pesanan</th>
+                                    <td>1 dus, boleh campur varian</td>
+                                </tr>
+                                <tr>
+                                    <th>Wilayah kirim</th>
+                                    <td>Seluruh Pulau Jawa</td>
+                                </tr>
+                                <tr class="highlight-row">
+                                    <th>Harga jual eceran disarankan</th>
+                                    <td>Rp28.000 / buah</td>
+                                </tr>
+                                <tr class="highlight-row">
+                                    <th>Untung bersih per dus (24 buah)</th>
+                                    <td>Rp168.000</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Kalkulator Keuntungan Interaktif -->
+                    <div class="card-box-dark">
+                        <span class="eyebrow eyebrow-dark">Kalkulator Interaktif</span>
+                        <h3 style="font-size: 1.3rem; font-weight: 800; margin-bottom: 6px;">Hitung Potensi Untung Toko Anda</h3>
+                        <p style="font-size: 14px; color: #A1A1AA; margin-bottom: 22px;">Sesuaikan jumlah dus dan harga jual di toko Anda.</p>
+
+                        <div class="calc-control">
+                            <label for="input-jumlah-dus">
+                                <span>Jumlah Pesanan (Dus)</span>
+                                <strong id="label-jumlah-dus">1 Dus (24 buah)</strong>
+                            </label>
+                            <input type="range" id="input-jumlah-dus" min="1" max="20" value="1">
+                        </div>
+
+                        <div class="calc-control">
+                            <label for="input-harga-jual">
+                                <span>Harga Jual di Toko Anda (per buah)</span>
+                                <span>Modal: Rp21.000</span>
+                            </label>
+                            <input type="number" id="input-harga-jual" value="28000" step="1000" min="21000">
+                        </div>
+
+                        <div class="calc-result-grid">
+                            <div class="calc-stat">
+                                <span>Total Modal Belanja</span>
+                                <strong id="hasil-modal">Rp504.000</strong>
+                            </div>
+                            <div class="calc-stat">
+                                <span>Total Omzet Penjualan</span>
+                                <strong id="hasil-omzet">Rp672.000</strong>
+                            </div>
+                            <div class="calc-stat profit-highlight">
+                                <span>Estimasi Keuntungan Bersih Anda</span>
+                                <strong id="hasil-untung">Rp168.000</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             6. CARA JADI RESELLER (4 LANGKAH PRAKTIS)
+             ================================================================= -->
+        <section id="cara-reseller" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Alur Kemitraan</span>
+                    <h2 class="section-title">Cara Jadi Reseller Case Rawuh</h2>
+                    <p class="section-subtitle">Tanpa biaya pendaftaran atau syarat deposit rumit. Cukup mulai dari 1 dus.</p>
+                </div>
+
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-number">01</div>
+                        <h3>Pilih Varian &amp; Seri</h3>
+                        <p>Tentukan komposisi 24 buah (1 dus) dari 6 varian tersedia untuk seri iPhone 11 sampai 16.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">02</div>
+                        <h3>Kirim Daftar ke WhatsApp</h3>
+                        <p>Gunakan fitur <strong>Dus Saya</strong> di web ini untuk membuat format pesanan otomatis ke admin.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">03</div>
+                        <h3>Konfirmasi &amp; QC Workshop</h3>
+                        <p>Tim kami mengecek kesiapan stok dan melakukan pemeriksaan mutu sebelum pengemasan dus.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">04</div>
+                        <h3>Pengiriman Se-Pulau Jawa</h3>
+                        <p>Pesanan dikirim via ekspedisi kargo/reguler dari Semarang atau dapat diambil di workshop.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             7. TENTANG KAMI, IZIN USAHA NIB & SNI, SERTA WORKSHOP
+             ================================================================= -->
+        <section id="tentang" class="section-padding bg-soft">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Profil &amp; Legalitas</span>
+                    <h2 class="section-title">Tentang Case Rawuh</h2>
+                    <p class="section-subtitle">Case iPhone rumahan dari workshop kami sendiri di Semarang.</p>
+                </div>
+
+                <!-- Kartu Izin Usaha -->
+                <div class="legal-banner">
